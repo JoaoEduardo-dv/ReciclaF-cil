@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ReciclaFácil – Separe corretamente, preserve o planeta</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <a class="logo" href="#" aria-label="ReciclaFácil">
+      <span class="logo-icone">♻</span><span>ReciclaFácil</span>
+    </a>
+    <button id="tema" class="tema" type="button" aria-label="Alternar tema claro/escuro">
+      <span class="tema-sol">☀</span><span class="tema-lua">☾</span><span class="tema-bola"></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-texto">
+        <p class="chamada">Pequenas atitudes, grandes mudanças</p>
+        <h1>Separe corretamente, preserve o <em>planeta!</em></h1>
+        <p class="sub">Descubra onde descartar cada material, teste seus conhecimentos e aprenda a viver de forma mais sustentável.</p>
+        <form id="busca" class="busca" autocomplete="off">
+          <input id="campo" type="text" placeholder="Ex: garrafa PET, papel, vidro..." aria-label="Buscar material" list="sugestoes">
+          <datalist id="sugestoes"></datalist>
+          <button type="submit">Buscar</button>
+        </form>
+      </div>
+      <div class="hero-globo" aria-hidden="true">
+        <div class="globo"><span class="broto">🌱</span></div>
+      </div>
+    </section>
+
+    <section id="resultado" class="resultado" hidden aria-live="polite"></section>
+
+    <section class="categorias" id="categorias" aria-label="Categorias de materiais"></section>
+
+    <section class="rodape-cards">
+      <article class="quiz-card">
+        <span class="quiz-icone">?</span>
+        <div>
+          <h2>Quiz da Reciclagem</h2>
+          <p>Teste seus conhecimentos e descubra o quanto você sabe sobre reciclagem!</p>
+          <button id="iniciarQuiz" type="button">▶ Iniciar Quiz</button>
+        </div>
+      </article>
+      <article class="dicas-card">
+        <h2><span>💡</span> Dicas Sustentáveis</h2>
+        <p>Pequenas atitudes fazem uma grande diferença.</p>
+        <div id="dicas" class="dicas"></div>
+        <p id="dicaTexto" class="dica-texto" hidden></p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="rodape">ReciclaFácil · Cada descarte correto conta.</footer>
+
+  <div id="modal" class="modal" hidden>
+    <div class="modal-caixa" role="dialog" aria-modal="true" aria-labelledby="modalTitulo">
+      <button id="fechar" class="fechar" type="button" aria-label="Fechar">✕</button>
+      <div id="modalConteudo"></div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
