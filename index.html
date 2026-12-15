@@ -3,9 +3,10 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aprenda a separar materiais recicláveis, descobrir o descarte correto e adotar práticas sustentáveis.">
   <title>ReciclaFácil – Separe corretamente, preserve o planeta</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="shortcut icon" href="Emblema Verde de Reciclagem (1).png" type="image/x-icon" id="icone">
+  <link rel="shortcut icon" href="Emblema Verde de Reciclagem (1).png" type="image/x-icon">
 </head>
 <body>
   <header class="topo">
@@ -36,6 +37,16 @@
 
     <section id="resultado" class="resultado" hidden aria-live="polite"></section>
 
+    <section class="aviso-coleta" aria-label="Aviso de recebimento de materiais">
+      <div class="aviso-icone">♻️</div>
+      <div>
+        <h2>Estamos recebendo materiais recicláveis!</h2>
+        <p>Traga seus materiais recicláveis ao <strong>IFRN - Campus São Gonçalo do Amarante</strong>.</p>
+        <span>🕒 Horário de recebimento: das 08h às 17h, de segunda à sexta.</span>
+        <p class="aviso-nota">Separe os materiais corretamente antes de entregá-los. Volte aqui para consultar os materiais aceitos.</p>
+      </div>
+    </section>
+
     <section class="categorias" id="categorias" aria-label="Categorias de materiais"></section>
 
     <section class="rodape-cards">
@@ -54,6 +65,61 @@
         <p id="dicaTexto" class="dica-texto" hidden></p>
       </article>
     </section>
+
+    <section class="compostagem" id="compostagem">
+      <div class="compostagem-titulo">
+        <span>🌱</span>
+        <div>
+          <h2>Aprenda a fazer sua própria compostagem</h2>
+          <p>Transforme resíduos orgânicos em adubo natural.</p>
+        </div>
+      </div>
+
+      <div class="compostagem-intro">
+        A compostagem é um processo de decomposição da matéria orgânica que transforma restos vegetais em um composto que pode ser utilizado para enriquecer o solo.
+      </div>
+
+      <div class="compostagem-etapas">
+        <article class="etapa-compostagem">
+          <span>01</span>
+          <h3>Prepare o recipiente</h3>
+          <p>Utilize uma composteira ou recipiente adequado, com ventilação e drenagem. Mantenha-o em local protegido de chuva excessiva e sol intenso.</p>
+          <small>🪣 Recipiente ventilado</small>
+        </article>
+
+        <article class="etapa-compostagem">
+          <span>02</span>
+          <h3>Separe os materiais</h3>
+          <p>Reúna cascas de frutas, restos de verduras, borra de café, folhas secas e pequenos resíduos vegetais.</p>
+          <small>🍌 Resíduos orgânicos</small>
+        </article>
+
+        <article class="etapa-compostagem">
+          <span>03</span>
+          <h3>Monte as camadas</h3>
+          <p>Alterne camadas de resíduos orgânicos úmidos com materiais secos, como folhas secas e serragem não tratada.</p>
+          <small>🍂 Materiais secos e úmidos</small>
+        </article>
+
+        <article class="etapa-compostagem">
+          <span>04</span>
+          <h3>Cuide da composteira</h3>
+          <p>Mantenha a mistura úmida, sem encharcar, e revolva periodicamente para favorecer a entrada de ar e a decomposição.</p>
+          <small>💧 Umidade e ventilação</small>
+        </article>
+
+        <article class="etapa-compostagem">
+          <span>05</span>
+          <h3>Aguarde a decomposição</h3>
+          <p>O tempo varia conforme os materiais e as condições. O composto estará pronto quando apresentar aspecto homogêneo, cor escura e cheiro de terra.</p>
+          <small>🌿 Adubo natural</small>
+        </article>
+      </div>
+
+      <div class="compostagem-alerta">
+        <strong>⚠️ Atenção:</strong> em composteiras domésticas simples, evite carnes, ossos, laticínios, óleo, alimentos muito gordurosos e fezes de animais. Esses materiais podem causar mau cheiro e atrair animais.
+      </div>
+    </section>
   </main>
 
   <footer class="rodape">ReciclaFácil · Cada descarte correto conta.</footer>
@@ -65,7 +131,7 @@
     </div>
   </div>
 
-  <div id="toast" class="toast" role="status"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
   <script src="script.js"></script>
 </body>
 </html>
